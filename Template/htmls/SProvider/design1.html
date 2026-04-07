@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Service Provider</title>
+<link href="https://fonts.googleapis.com/css?family=Russo+One" rel="stylesheet">
+<style>
+    body{background: url("{% static 'bg.jpg' %}");
+	background-size:cover;
+	font-family: 'Russo One', sans-serif;
+	background-color: #00FFFF;
+    }
+    h1{
+    color:white;
+    }
+.topnav {
+  overflow: hidden;
+  background-color: #812;
+}
+
+.topnav a {
+  float: left;
+  color: #FFF000;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.topnav a:hover {
+  background-color: #ccc;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: #00FFFF;
+  color: white;
+}
+.style1 {color: #000000}
+.style2 {color: #000000; }
+</style>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<body>
+
+<h1 align="center" class="style1">Attention Enhanced Deep Learning Framework for Driver Drowsiness Detection in Intelligent Transportation Systems</h1>
+
+<div class="topnav">
+
+  <p><a  href="{% url 'View_Driver_DataSet_Details' %}"  >View Data Set Details</a>
+    <a href="{% url 'Train_Driver_Drowsiness_DataSetDetails' %}">|| Train and Test For Driver Drowsiness Prediction  || </a>
+    <a href="{% url 'Test_Driver_Drowsiness_DataSet_Details' %}">Find For Drowsiness Prediction  || </a>
+  <a href="{% url 'View_Driver_Drowsiness_Classification_Details' %}">View All Driver Drowsiness Details ||</a></p>
+  <p><a href="{% url 'View_Test_Results' %}">View Data Sets Tested Details</a>
+     <a href="{% url 'View_Remote_Users' %}">|| View All Remote Users</a>
+     <a href="{% url 'charts' 'line' %}">|| View Driver Drowsiness Tested Results || </a>
+     <a href="{% url 'charts1' 'line' %}">View Train and Tested Results || </a>
+     <a href="{% url 'login'  %}">Logout</a></p>
+</div>
+
+
+
+<div class="mainholder">
+{% block researchblock %}
+{% endblock %}
+</div>
+</body>
+</html>

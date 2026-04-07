@@ -1,0 +1,70 @@
+{% extends 'SProvider/design1.html' %}
+{% block researchblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {background-color:#FFFFFF;}
+			.container-fluid {padding:50px;}
+			.container{background-color:white;padding:50px;   }
+			#title{font-family: 'Fredoka One', cursive;
+}
+			.text-uppercase{
+			font-family: 'Righteous', cursive;
+
+			}
+			.tweettext{
+
+    border: 2px solid yellowgreen;
+    width: 1104px;
+    height: 442px;
+    overflow: scroll;
+    background-color:;
+}
+.style6 {color: #FF0000}
+        .style7 {color: #FF0000; font-weight: bold; }
+        </style>
+
+	<body>
+	<div class="container-fluid">
+		<div class="container">
+
+			<div class="row">
+				<div class="col-md-5">
+ 					 <table border="5" bordercolor="#FF00FF">
+                       <p class="style7">VIEW ALL DRIVER DROWSINESS CLASSIFICATION !!! </p>
+                       <table border="0" >
+                                    <tr><td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Vechile Number</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Registration State</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Driver DL Number</strong></span></div></td>
+                          
+                                        <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Drowsiness Classification</strong></span></div></td>
+                      </tr>
+                            {% for object in list_objects %}
+                      <tr>
+
+                                        <td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.names}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px;  "><div align="center">{{object.reg_State}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.driver_dl_no}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.classification}}</div></td>
+                         </tr>
+
+                                        {% endfor %}
+                      </table>
+				</div>
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+    <tr>

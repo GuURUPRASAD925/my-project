@@ -1,0 +1,105 @@
+{% extends 'SProvider/design1.html' %}
+{% block researchblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {background-color:#000000;}
+			.container-fluid {padding:50px;}
+			.container{background-color:white;padding:50px;   }
+			#title{font-family: 'Fredoka One', cursive;
+}
+			.text-uppercase{
+			font-family: 'Righteous', cursive;
+
+			}
+			.tweettext{
+
+    border: 2px solid yellowgreen;
+    width: 1104px;
+    height: 442px;
+    overflow: scroll;
+    background-color:;
+}
+		.style1 {
+	color: #FF0000;
+	font-weight: bold;
+}
+.style4 {color: #FFFF00; font-weight: bold; }
+        .style5 {color: #FFFF00}
+        </style>
+
+	<body>
+	<div class="container-fluid">
+		<div >
+
+			<div class="row">
+				<div class="col-md-5">
+ 					<form role="form" method="POST" >
+						{% csrf_token %}
+						<fieldset>
+							<p class="text-uppercase pull-center style1">VIEW ALL DRIVER DROWSINESS CLASSIFICATION  !!! </p>
+                            <hr>
+                            <div>
+                                  <table border="5" bordercolor="#FF00FF">
+                       <table border="0" >
+                                    <tr><td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Vechile Number</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Registration State</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Driver DL Number</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Vehicle Status</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Driver Steering Behavior</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Driver Drowsiness Status</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Cause Of Drowsiness</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Detection Speed</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Detection Place</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Detection City</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Detection Time</strong></span></div></td>
+                          <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Detection Date</strong></span></div></td>
+                                        <td bgcolor="#66FF00"><div align="center"><span class="style6"><strong>Drowsiness Classification</strong></span></div></td>
+                      </tr>
+                            {% for object in objs %}
+                      <tr>
+
+                                        <td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.names}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px;  "><div align="center">{{object.reg_State}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.driver_dl_no}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.vehicle_status}}</div></td>
+                                         <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.driver_steering_behavior}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.driver_drowsiness_status}}</div></td>
+                                        <td  bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.causeOf_drowsiness}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.detection_speed}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.detection_place}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.detection_city}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.detection_time}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.detection_date}}</div></td>
+                                        <td bgcolor="#FFFFFF" style="font-family:monospace; font-size:19px; "><div align="center">{{object.classification}}</div></td>
+                                  </tr>
+
+                                        {% endfor %}
+                      </table>
+
+
+                            </div>
+
+
+
+
+						</fieldset>
+					</form>
+				</div>
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+    <tr>

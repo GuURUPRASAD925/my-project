@@ -1,0 +1,17 @@
+Vechile_no,reg_State,driver_dl_no,vehicle_status,driver_steering_behavior,dstatus,cdrow,detection_speed,detection_place,detection_city,detection_time,detection_date,results
+AP-02-342892,Andra Pradesh,Ap0220072389323,Loading,Normal,head bobbing and inability to keep eyes open,No Accident,120,Chennai,Tamil Nadu,23:20,15/07/2021,0
+AP-02-842992,Andra Pradesh,Ap0220116389323,Empty,Normal,Feeling restless by closing eyes often while driving the vechile,No Accident,98,Karnool,Andrapradesh,22:10,17/07/2021,0
+AP-02-742092,Andra Pradesh,Ap0219978380323,Loading,Normal,irritable or impatient in the eyes,No Accident,140,Hydrabad,Telungana,18:11,21/07/2021,0
+AP-02-142092,Andra Pradesh,Ap0219811309323,Loading,Abnormal,found slepless in the eyes and closing eyes for long time,About to Accident,110,Secundrabad,Telungana,9:10,17/07/2021,1
+AP-02-421892,Andra Pradesh,Ap0219977309023,Loading,Normal,Taking a Nap to Take the Edge Off Sleepiness,No Accident,130,Chennai,Tamil Nadu,23:20,15/07/2021,0
+AP-02-542292,Andra Pradesh,Ap0219929309313,Empty,Normal,"feeling sleepy or tired, or being unable to keep your eyes open",No Accident,140,Bangalore,Karnataka,22:10,07-09-21,0
+KA-02-772892,Karnataka,KA0219912345673,Loading,Normal,Driver Depression is increasing drowsiness,Accident,160,Simoga,Karnataka,21:45,07-07-21,2
+KA-02-897263,Karnataka,KA0219959375613,Empty,Abnormal,causing driver to feel to sleep and closing eyes often,No Accident,80,Tumkur,Karnataka,22:10,17/07/2021,0
+KA-02-982732,Karnataka,KA0219939872631,Loading,Normal,head bobbing and inability to keep eyes open,No Accident,135,Davanagere,Karnataka,23:20,16/07/2021,0
+KA-02-789272,Karnataka,KA0219979829381,Empty,Normal,The Driver common causes of excessive sleepiness are sleep deprivation captured. ,No Accident,150,Mysore,Karnataka,19:10,17/07/2021,0
+KA-02-709821,Karnataka,KA0219987829384,Loading,Normal,The driver head found often to fall down on steering,No Accident,160,Mandya,Karnataka,21:17,15/07/2021,0
+KA-02-901821,Karnataka,KA0219997617283,Empty,Normal,feeling of being sleepy and lethargic,No Accident,156,Pune,Maharastra,21:51,17/07/2021,0
+AP-02-342892,Andra Pradesh,Ap0220176380313,Loading,Normal,The driver is smooking while driving vechile and feeling tired ,No Accident,140,Nellore,Andrapradesh,20:30,15/07/2021,0
+AP-02-812112,Andra Pradesh,Ap0219819081313,Empty,Normal,Drowsiness found feeling abnormally sleepy during driving by putting head down,About to Accident,130,Guntur,Andrapradesh,19:20,17/07/2021,1
+AP-02-412892,Andra Pradesh,Ap0219812538132,Loading,Normal,being unable to keep driver eyes open,No Accident,111,Hindupoor,Andrapradesh,21:15,15/07/2021,0
+TN-02-928302,Tamilnadu,TN0219946189283,Empty,Normal,Feeling restless by closing eyes often while driving the vechile,No Accident,130,Madurai,Tamil Nadu,21:18,17/07/2021,0

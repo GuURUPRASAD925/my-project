@@ -1,0 +1,93 @@
+{% extends 'RUser/design.html' %}
+{% block userblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {background-color:#FFFFFF;}
+			.container-fluid {padding:50px;}
+			.container{background-color:white;padding:50px;}
+			#title{font-family: 'Fredoka One', cursive;
+}
+			.text-uppercase{
+			font-family: 'Righteous', cursive;
+
+			}
+			input,textarea{
+			font-family:Aldrich;
+			font-size:15px;
+			}
+        .style5 {color: #FF0000; font-weight: bold; font-style: italic; }
+        .style6 {color: #FFFF00}
+        </style>
+
+	<body>
+	<div class="container-fluid">
+		<div>
+
+			<div class="row">
+				<div class="col-md-5">
+ 					<form action="{% url 'Add_DataSet_Details' %}" method="post" enctype="multipart/form-data">
+            {% csrf_token %}<span class="style5">Browse Driving Data Set</span>
+              <input type="file"
+                   title="Upload excel file"
+                   name="excel_file"
+                   style="border: 1px solid black; padding: 5px;"
+                   required="required">
+            <p>
+            <input type="submit"
+                   value="Upload"
+                   style="border: 1px solid green; padding:5px; border-radius: 2px; cursor: pointer;">
+        </form>
+
+        <p></p>
+
+
+        <hr><fieldset><form role="form" method="POST" >
+                    <table border="2" bordercolor="#FF00FF">
+                      <tr><td width="147" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Vechile Number</span></div></td>
+                      <td width="143" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Registration State</span></div></td>
+                      <td width="84" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Driver DL Number</span></div></td>
+                          <td width="67" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Vehicle Status</span></div></td>
+                          <td width="103" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Driver Steering Behavior</span></div></td>
+                          <td width="114" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Driver Drowsiness Status</span></div></td>
+                          <td width="79" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Cause Of Drowsiness</span></div></td>
+                          <td width="66" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Detection Speed</span></div></td>
+                          <td width="79" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Detection Place</span></div></td>
+                          <td width="112" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Detection City</span></div></td>
+                          <td width="62" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Detection Time</span></div></td>
+                          <td width="66" bgcolor="#0000FF"><div align="center"><span class="style8 style6">Detection Date</span></div></td>
+                      </tr>
+
+
+        {% for row in excel_data %}
+<tr>
+            {% for cell in row %}
+                     <td bgcolor="#FFFFFF">   {{ cell }}&nbsp;&nbsp&nbsp;&nbsp;
+            {% endfor %}
+
+            <br></td></tr>
+        {% endfor %}
+          </table>
+
+{{obj}}
+
+						</fieldset>
+					</form>
+				</div>
+
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
